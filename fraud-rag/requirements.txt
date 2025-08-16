@@ -1,0 +1,15 @@
+pandas
+numpy
+faker
+lightgbm
+scikit-learn
+pyarrow
+faiss-cpu
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-community
+langchain-openai
+python-dotenv
+shap

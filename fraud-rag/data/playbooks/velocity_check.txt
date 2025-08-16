@@ -1,0 +1,8 @@
+Title: High-Velocity Transaction Detection
+Version: 1.0
+Policy: Flag accounts with more than 5 transactions within a 1-hour window, or cumulative spend above $5,000 in 24 hours.
+Rationale: Unusual transaction velocity is a common sign of account takeover or bot-driven fraud.
+Investigation Steps:
+1. Review transaction timestamps and amounts in the past 24h.
+2. Check if transactions involve unusual merchants or countries for this account.
+3. If confirmed, escalate to Tier 2 investigation.
